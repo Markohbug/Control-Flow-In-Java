@@ -18,7 +18,7 @@ if (res == true) {
 if (res != true)
     IO.println("Java is fun and Python is fun!!!");
 else
-    IO.println("Printing is progress.....");
+    IO.println("Printing in progress.....");
 
 if (y <= x)
     IO.println("........... Yes.........");
@@ -39,7 +39,30 @@ else
    IO.println("It's cold outside don't be alone.");
    else
        IO.println("It is Hot, drink enough water");
+// Ternary Operator
+    int income = 100_000;
+    int myIncome = Integer.parseInt(NumberFormat.getCurrencyInstance().format(income));
 
+    String loanEligibility = myIncome > 50_000 ? "Eligible for loan" : "Not Eligible, try again in 2 years";
+
+    // Switch Statement
+    String siteAccess = "Admin";
+
+    switch (siteAccess) {
+        case "Moderator":
+            IO.println("You do not have access!!!");
+              break;
+        case "Visitor":
+            IO.println("https//:freind.com");
+            break;
+        case "Admin":
+            IO.println("Access Granted! Enjoy");
+            break;
+        default:
+            IO.println("CHECK OUR NEW PRODUCTS TODAY");
+
+            
+    }
 
 }
 
