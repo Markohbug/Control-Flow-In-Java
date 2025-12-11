@@ -61,7 +61,7 @@ else
         default:
             IO.println("CHECK OUR NEW PRODUCTS TODAY");
 
-            
+
     }
 
 }
